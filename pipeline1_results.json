@@ -1,0 +1,41 @@
+[
+  {
+    "pipeline": "Pipeline 1 - LLM-Only",
+    "query": "What is the capital of France?",
+    "answer": "The capital of France is Paris. It is known for its iconic landmarks such as:\n* The Eiffel Tower\n* The Louvre Museum\n* Notre-Dame Cathedral\nParis is a major cultural and economic center, attracting millions of visitors each year.",
+    "metrics": {
+      "prompt_tokens": 63,
+      "completion_tokens": 53,
+      "total_tokens": 116,
+      "latency_ms": 493,
+      "model": "llama-3.3-70b-versatile",
+      "cost_usd": 6.84e-08
+    }
+  },
+  {
+    "pipeline": "Pipeline 1 - LLM-Only",
+    "query": "Explain transformer architecture in 3 sentences.",
+    "answer": "The transformer architecture is a type of neural network introduced in 2017, primarily designed for natural language processing tasks. It relies on self-attention mechanisms to weigh the importance of different input elements, allowing for parallelization and improved performance. The architecture consists of an encoder and a decoder, with the encoder taking in a sequence of tokens and the decoder generating output sequences, using components such as:\n* Self-attention layers\n* Feed-forward neural networks\n* Layer normalization and residual connections.",
+    "metrics": {
+      "prompt_tokens": 65,
+      "completion_tokens": 98,
+      "total_tokens": 163,
+      "latency_ms": 572,
+      "model": "llama-3.3-70b-versatile",
+      "cost_usd": 9.62e-08
+    }
+  },
+  {
+    "pipeline": "Pipeline 1 - LLM-Only",
+    "query": "What are the main causes of inflation?",
+    "answer": "The main causes of inflation are:\n* Demand and supply imbalance: When demand exceeds supply, businesses raise prices.\n* Monetary policy: Excessive money printing by central banks increases money supply, leading to inflation.\n* Economic growth: A rapidly growing economy can lead to higher demand and prices.\n* Increase in production costs: Higher wages, raw materials, and other costs can lead to higher prices.\n* External factors: \n  * Exchange rates: A weak currency can make imports more expensive.\n  * Global events: Wars, natural disasters, and trade restrictions can disrupt supply chains and drive up prices.",
+    "metrics": {
+      "prompt_tokens": 64,
+      "completion_tokens": 120,
+      "total_tokens": 184,
+      "latency_ms": 484,
+      "model": "llama-3.3-70b-versatile",
+      "cost_usd": 1.086e-07
+    }
+  }
+]
